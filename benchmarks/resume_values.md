@@ -52,9 +52,8 @@ The count includes 220 parameterized authorization cases. The burst test admitte
 
 ## Résumé bullet
 
-Implemented Redis sliding-window rate limiting and structured audit logs, configured Docker Compose and GitHub Actions CI, and verified 267 passing Pytest cases with 96.82% backend statement coverage locally.
+Implemented Redis sliding-window rate limiting and structured audit logs, deployed a three-service Docker Compose stack, and validated 267 Pytest cases at 96.82% backend statement coverage in GitHub Actions.
 
 [Coverage and burst evidence](R8_R9.md) · [CI workflow](../.github/workflows/ci.yml)
 
-Compose and workflow configuration passed static checks. Container startup and hosted
-CI execution remain unverified.
+[Verified GitHub Actions run](https://github.com/nishant-0411/Internal-Chatbot-Role-Based-Access-Control/actions/runs/51268393478) including a live Phi-3 Mini chat in a disposable Docker Compose deployment.
