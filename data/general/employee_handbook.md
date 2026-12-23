@@ -1,7 +1,7 @@
 ---
 title: Employee Handbook
-department: hr
-role_access: employee,manager,hr
+department: general
+role_access: employee,manager,hr,engineering,finance,marketing,legal,operations,c-level
 sensitivity: medium
 document_type: policy_handbook
 applicability: company_wide

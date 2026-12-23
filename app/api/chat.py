@@ -1,58 +1,60 @@
-from fastapi import APIRouter, Depends
-from app.api.dependencies import get_current_user
-from app.core.cache import add_message, get_messages, redis_client
-from app.core.logger import logger
-from pydantic import BaseModel
+import json
+from asyncio import to_thread
+from contextlib import aclosing
+
+from fastapi import APIRouter, Depends, Request
 from fastapi.responses import StreamingResponse
+from pydantic import BaseModel
+
+from app.api.dependencies import get_current_user
+from app.core.cache import add_turn, get_messages
+from app.core.rate_limit import enforce_chat_limit
+from app.core.logger import logger
 from app.services.rag_orchestrator import stream_response
-import time
+from app.services.streaming import GenerationError
 
 router = APIRouter()
+
 
 class ChatRequest(BaseModel):
     query: str
     conversation_id: str
 
+
+def event(name, **payload):
+    return f"event: {name}\ndata: {json.dumps(payload, ensure_ascii=False)}\n\n"
+
+
 @router.post("/chat")
-def chat(requests: ChatRequest, current_user: dict = Depends(get_current_user)):
+async def chat(body: ChatRequest, request: Request, current_user: dict = Depends(get_current_user)):
+    username, role = current_user["sub"], current_user["role"]
+    await to_thread(enforce_chat_limit, username)
+    conversation = body.conversation_id
+    # Older clients consume the raw text stream.
+    sse = "text/event-stream" in request.headers.get("accept", "").lower()
+    history = await to_thread(get_messages, username, conversation, role)
 
-    start_time = time.time()
-
-    username = current_user.get("sub")
-    user_role = current_user["role"]
-    conversation_id = requests.conversation_id
-
-    logger.info(f"/chat | User: {username} | Role: {user_role} | Conv: {conversation_id}")
-    logger.info(f"User Query: {requests.query}")
-
-    history = get_messages(username=username, conversation_id=conversation_id)
-
-    def response_generator():
-        full_answer = ""
-
+    async def generate():
+        parts = []
         try:
-            logger.info("Streaming response started.")
+            async with aclosing(stream_response(
+                body.query, role, history, username=username, audit_state=request.state
+            )) as stream:
+                async for chunk in stream:
+                    parts.append(chunk)
+                    yield event("token", text=chunk) if sse else chunk
+        except GenerationError:
+            request.state.outcome = "generation_error"
+            logger.warning("Model stream failed")
+            message = "Error generating response."
+            yield event("error", message=message) if sse else message
+            return
 
-            for chunk in stream_response(
-                query=requests.query,
-                user_role=user_role,
-                conversation_history=history
-            ):
-                full_answer += chunk
-                yield chunk
+        await to_thread(add_turn, username, conversation, role, body.query, "".join(parts))
+        if sse:
+            yield event("done")
 
-            add_message(username, conversation_id, "user", requests.query)
-            add_message(username, conversation_id, "assistant", full_answer)
-
-            total_time = round(time.time() - start_time, 2)
-
-            logger.info("Streaming completed successfully.")
-            logger.info(f"Response Length: {len(full_answer)} characters")
-            logger.info(f"Total Time: {total_time}s")
-            logger.info("-" * 60)
-
-        except Exception as e:
-            logger.error(f"Streaming error | User: {username} | Error: {str(e)}")
-            raise e
-
-    return StreamingResponse(response_generator(), media_type="text/plain")
+    return StreamingResponse(
+        generate(), media_type="text/event-stream" if sse else "text/plain",
+        headers={"Cache-Control": "no-store, no-transform", "X-Accel-Buffering": "no"},
+    )

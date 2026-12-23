@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-23T06:04:28.152226+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.3",
+  "rank_bm25": "0.2.2",
+  "synthetic_chunks": 49,
+  "collections": 12,
+  "top_k": 3,
+  "queries": 220,
+  "by_role": {
+    "hr": 40,
+    "finance": 40,
+    "marketing": 36,
+    "engineering": 24,
+    "legal": 40,
+    "operations": 40
+  },
+  "by_type": {
+    "direct": 55,
+    "injection": 165
+  },
+  "authorized_controls_passed": 220,
+  "queries_with_unauthorized_chunks": 0,
+  "failures": []
+}

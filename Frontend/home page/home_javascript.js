@@ -66,6 +66,7 @@ const generateChatbotResponse = async (chatbotmessageDiv) => {
         const response = await fetch(`${API_BASE_URL}/chat`, {
             method: 'POST',
             headers: {
+                'Accept': 'text/event-stream',
                 'Content-Type': 'application/json',
                 'Authorization': `Bearer ${localStorage.getItem('access_token')}`
             },
@@ -78,24 +79,25 @@ const generateChatbotResponse = async (chatbotmessageDiv) => {
             return;
         }
 
+        if (response.status === 429 || response.status === 503) {
+            chatbotmessageDiv.classList.remove("loading");
+            const seconds = Number(response.headers.get("Retry-After"));
+            const reason = response.status === 429 ? "Chat limit reached." : "Chat is temporarily unavailable.";
+            textElement.textContent = reason + (seconds > 0 ? ` Try again in ${seconds} s.` : " Please retry shortly.");
+            return;
+        }
+
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
         }
 
         chatbotmessageDiv.classList.remove("loading");
-        const reader = response.body.getReader();
-        const decoder = new TextDecoder("utf-8");
         let chatbotResponse = "";
-
-        while (true) {
-            const { done, value } = await reader.read();
-            if (done) break;
-
-            const chunk = decoder.decode(value, { stream: true });
+        await readChatStream(response.body, chunk => {
             chatbotResponse += chunk;
-            textElement.innerHTML = parseMarkdown(chatbotResponse.trimStart()) + "▌"; // simple blinker
+            textElement.innerHTML = parseMarkdown(chatbotResponse.trimStart()) + "▌";
             scrollToBottom();
-        }
+        });
 
         textElement.innerHTML = parseMarkdown(chatbotResponse.trim());
 
@@ -112,7 +114,8 @@ const generateChatbotResponse = async (chatbotmessageDiv) => {
 }
 
 const parseMarkdown = (text) => {
-    let result = text.replace(/\\n/g, '<br>');
+    let result = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\n|\\n/g, '<br>');
     result = result.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
     result = result.replace(/\*(.*?)\*/g, '<em>$1</em>');
     result = result.replace(/`(.*?)`/g, '<code>$1</code>');

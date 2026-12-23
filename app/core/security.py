@@ -20,8 +20,6 @@ def verify_password(normal_password: str, hashed_password: str) -> bool:
     return result
 
 def create_access_tokens(data: dict) -> str:
-    logger.info(f"Creating access token for user: {data.get('sub')} | Role: {data.get('role')}")
-
     to_encode = data.copy()
     expire = datetime.now(timezone.utc) + timedelta(minutes=settings.ACCESS_TOKENS_EXPIRE_MINUTES)
     to_encode.update({"exp": expire})
@@ -32,11 +30,8 @@ def create_access_tokens(data: dict) -> str:
 def decode_token(token: str):
     try:
         data = jwt.decode(token, settings.SECRET_KEY, algorithms=[settings.ALGORITHM])
-        logger.info(
-            f"Token decoded successfully | User: {data.get('sub')} | Role: {data.get('role')}"
-        )
         return data
-    except JWTError as e:
-        logger.warning(f"JWT decoding failed: {str(e)}")
+    except JWTError:
+        logger.warning("JWT decoding failed")
         return None
     

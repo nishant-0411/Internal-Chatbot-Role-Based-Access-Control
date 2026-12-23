@@ -1,7 +1,7 @@
 ---
 title: Operations RBAC Hierarchy
 department: operations
-role_access: employee,employee,manager,admin,c-level
+role_access: operations,employee,manager,admin,c-level
 sensitivity: high
 document_type: rbac_hierarchy
 last_updated: 2026-03-03

@@ -1,7 +1,7 @@
 ---
 title: Legal RBAC Hierarchy
 department: legal
-role_access: employee,employee,manager,admin,c-level
+role_access: legal,employee,manager,admin,c-level
 sensitivity: high
 document_type: rbac_hierarchy
 last_updated: 2026-03-03

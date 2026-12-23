@@ -3,23 +3,30 @@
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
-from pydantic_settings import BaseSettings
+from pydantic import PositiveInt
+from pydantic_settings import BaseSettings, SettingsConfigDict
 from app.core.logger import logger
 
 class Settings(BaseSettings):
     SECRET_KEY: str 
     ACCESS_TOKENS_EXPIRE_MINUTES: int
     OLLAMA_MODEL: str 
-    OLLAMA_URL: str 
+    OLLAMA_URL: str
+    OLLAMA_NUM_CTX: PositiveInt = 8192
+    OLLAMA_NUM_PREDICT: PositiveInt | None = None
     ALGORITHM: str
     DATABASE_URL: str
-    MAX_HISTORY: int
-    CSV_PATH: str
-    DEFAULT_PASSWORD: str
+    CHAT_LIMIT: PositiveInt = 10
+    CHAT_WINDOW_SECONDS: PositiveInt = 60
+    MAX_HISTORY: PositiveInt
+    REDIS_URL: str = "redis://localhost:6379/0"
+    HISTORY_TTL_SECONDS: PositiveInt = 86400
+    RESPONSE_TTL_SECONDS: PositiveInt = 300
+    CSV_PATH: str = ""
+    DEFAULT_PASSWORD: str = ""
     DATA_PATH: str
 
-    class Config:
-        env_file = ".env"
+    model_config = SettingsConfigDict(env_file=".env")
 
 settings = Settings()
 logger.info("Application settings loaded successfully.")

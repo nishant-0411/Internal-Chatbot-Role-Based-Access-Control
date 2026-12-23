@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-23T06:29:20.054619+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.3",
+  "redis": "7.4.7",
+  "fastapi": "0.115.5",
+  "transport": "in-process ASGI, stubbed Ollama",
+  "requests": 100,
+  "limit": 10,
+  "window_s": 60,
+  "elapsed_s": 0.0603934999962803,
+  "statuses": {
+    "200": 10,
+    "429": 90
+  },
+  "window_members": 10,
+  "unique_request_ids": 100,
+  "retry_after_seconds": [
+    60
+  ],
+  "completed_streams": 10
+}

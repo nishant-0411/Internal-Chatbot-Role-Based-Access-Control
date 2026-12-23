@@ -1,0 +1,31 @@
+........................................................................ [ 26%]
+........................................................................ [ 53%]
+........................................................................ [ 80%]
+...................................................                      [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                               Stmts   Miss  Cover   Missing
+----------------------------------------------------------------
+app/api/auth.py                       54      4    93%   100-103
+app/api/chat.py                       42      0   100%
+app/api/dependencies.py               22      0   100%
+app/core/access.py                    15      0   100%
+app/core/audit.py                     41      0   100%
+app/core/cache.py                     45      1    98%   50
+app/core/config.py                    35      0   100%
+app/core/logger.py                     6      0   100%
+app/core/rate_limit.py                14      0   100%
+app/core/security.py                  29      0   100%
+app/models.py                         17      0   100%
+app/seed.py                           31      1    97%   55
+app/services/index_builder.py         72      8    89%   52, 56, 86-87, 91, 96-98
+app/services/rag_orchestrator.py      38      0   100%
+app/services/retrieval.py             38      0   100%
+app/services/streaming.py             33      2    94%   15, 31
+main.py                               34      2    94%   23-24
+----------------------------------------------------------------
+TOTAL                                566     18    97%
+Coverage JSON written to file benchmarks/r8_r9_coverage.json
+Required test coverage of 90% reached. Total coverage: 96.82%
+267 passed in 4.05s

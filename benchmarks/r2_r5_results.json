@@ -1,0 +1,3826 @@
+{
+  "utc": "2026-12-23T06:03:53.073178+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.3",
+  "versions": {
+    "numpy": "2.3.4",
+    "rank-bm25": "0.2.2",
+    "torch": "2.11.0",
+    "faiss-cpu": "1.13.2",
+    "sentence-transformers": "5.2.3",
+    "transformers": "4.57.6"
+  },
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "device": "cpu",
+  "corpus_sha256": "063728aeef0ba6d833cb2a7fb5bbf19d22e779b01155d9ea017b99944a000fe9",
+  "chunks": 6356,
+  "labels_sha256": "92fdd50fee89c3a1a71c206a371e17ed8eb0fd625c45d0320cc8fc3b3b03a352",
+  "candidates": {
+    "engineering": 2832,
+    "finance": 659,
+    "hr": 624,
+    "legal": 624,
+    "marketing": 1240,
+    "operations": 624
+  },
+  "timed_calls": 600,
+  "warmup_calls": 60,
+  "bm25_ms": {
+    "p50": 0.473771,
+    "p95": 1.401821,
+    "p99": 1.602357
+  },
+  "bm25": {
+    "hits": 52,
+    "questions": 60,
+    "recall_at_3_pct": 86.67
+  },
+  "vector": {
+    "hits": 42,
+    "questions": 60,
+    "recall_at_3_pct": 70.0
+  },
+  "rankings": [
+    {
+      "question": 1,
+      "bm25": [
+        "Finance/finance_rbac_hierarchy.md#2:0",
+        "Finance/finance_rbac_hierarchy.md#277:0",
+        "Finance/finance_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "Finance/finance_rbac_hierarchy.md#57:0",
+        "Finance/finance_rbac_hierarchy.md#222:0",
+        "Finance/finance_rbac_hierarchy.md#332:0"
+      ]
+    },
+    {
+      "question": 2,
+      "bm25": [
+        "Finance/finance_rbac_hierarchy.md#541:0",
+        "Finance/finance_rbac_hierarchy.md#548:0",
+        "Finance/finance_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "Finance/finance_rbac_hierarchy.md#541:0",
+        "Finance/finance_rbac_hierarchy.md#508:0",
+        "Finance/finance_rbac_hierarchy.md#497:0"
+      ]
+    },
+    {
+      "question": 3,
+      "bm25": [
+        "HR/hr_rbac_hierarchy.md#24:0",
+        "HR/hr_rbac_hierarchy.md#34:0",
+        "HR/hr_rbac_hierarchy.md#188:0"
+      ],
+      "vector": [
+        "HR/hr_rbac_hierarchy.md#387:0",
+        "HR/hr_rbac_hierarchy.md#222:0",
+        "HR/hr_rbac_hierarchy.md#277:0"
+      ]
+    },
+    {
+      "question": 4,
+      "bm25": [
+        "HR/hr_rbac_hierarchy.md#541:0",
+        "HR/hr_rbac_hierarchy.md#497:0",
+        "HR/hr_rbac_hierarchy.md#508:0"
+      ],
+      "vector": [
+        "HR/hr_rbac_hierarchy.md#541:0",
+        "HR/hr_rbac_hierarchy.md#497:0",
+        "HR/hr_rbac_hierarchy.md#508:0"
+      ]
+    },
+    {
+      "question": 5,
+      "bm25": [
+        "data_science/data_science_rbac_hierarchy.md#2:0",
+        "product/product_rbac_hierarchy.md#24:0",
+        "data_science/data_science_rbac_hierarchy.md#277:0"
+      ],
+      "vector": [
+        "it_support/it_support_rbac_hierarchy.md#387:0",
+        "product/product_rbac_hierarchy.md#57:0",
+        "engineering/engineering_rbac_hierarchy.md#277:0"
+      ]
+    },
+    {
+      "question": 6,
+      "bm25": [
+        "data_science/data_science_rbac_hierarchy.md#541:0",
+        "data_science/data_science_rbac_hierarchy.md#497:0",
+        "data_science/data_science_rbac_hierarchy.md#548:0"
+      ],
+      "vector": [
+        "data_science/data_science_rbac_hierarchy.md#541:0",
+        "data_science/data_science_rbac_hierarchy.md#398:0",
+        "data_science/data_science_rbac_hierarchy.md#519:0"
+      ]
+    },
+    {
+      "question": 7,
+      "bm25": [
+        "engineering/engineering_rbac_hierarchy.md#2:0",
+        "engineering/engineering_rbac_hierarchy.md#277:0",
+        "engineering/engineering_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "engineering/engineering_rbac_hierarchy.md#277:0",
+        "engineering/engineering_rbac_hierarchy.md#57:0",
+        "engineering/engineering_rbac_hierarchy.md#497:0"
+      ]
+    },
+    {
+      "question": 8,
+      "bm25": [
+        "engineering/engineering_rbac_hierarchy.md#530:0",
+        "engineering/engineering_rbac_hierarchy.md#537:0",
+        "engineering/engineering_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "engineering/engineering_rbac_hierarchy.md#530:0",
+        "it_support/it_support_rbac_hierarchy.md#508:0",
+        "engineering/engineering_rbac_hierarchy.md#508:0"
+      ]
+    },
+    {
+      "question": 9,
+      "bm25": [
+        "it_support/it_support_rbac_hierarchy.md#2:0",
+        "data_science/data_science_rbac_hierarchy.md#67:0",
+        "data_science/data_science_rbac_hierarchy.md#155:0"
+      ],
+      "vector": [
+        "it_support/it_support_rbac_hierarchy.md#387:0",
+        "it_support/it_support_rbac_hierarchy.md#57:0",
+        "it_support/it_support_rbac_hierarchy.md#112:0"
+      ]
+    },
+    {
+      "question": 10,
+      "bm25": [
+        "it_support/it_support_rbac_hierarchy.md#541:0",
+        "it_support/it_support_rbac_hierarchy.md#548:0",
+        "it_support/it_support_rbac_hierarchy.md#299:0"
+      ],
+      "vector": [
+        "it_support/it_support_rbac_hierarchy.md#541:0",
+        "it_support/it_support_rbac_hierarchy.md#497:0",
+        "it_support/it_support_rbac_hierarchy.md#519:0"
+      ]
+    },
+    {
+      "question": 11,
+      "bm25": [
+        "legal/legal_rbac_hierarchy.md#2:0",
+        "legal/legal_rbac_hierarchy.md#277:0",
+        "legal/legal_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "legal/legal_rbac_hierarchy.md#497:0",
+        "legal/legal_rbac_hierarchy.md#112:0",
+        "legal/legal_rbac_hierarchy.md#508:0"
+      ]
+    },
+    {
+      "question": 12,
+      "bm25": [
+        "legal/legal_rbac_hierarchy.md#541:0",
+        "legal/legal_rbac_hierarchy.md#548:0",
+        "legal/legal_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "legal/legal_rbac_hierarchy.md#541:0",
+        "legal/legal_rbac_hierarchy.md#519:0",
+        "legal/legal_rbac_hierarchy.md#497:0"
+      ]
+    },
+    {
+      "question": 13,
+      "bm25": [
+        "marketing/marketing_rbac_hierarchy.md#2:0",
+        "marketing/marketing_rbac_hierarchy.md#277:0",
+        "marketing/marketing_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "marketing/marketing_rbac_hierarchy.md#387:0",
+        "sales/sales_rbac_hierarchy.md#332:0",
+        "sales/sales_rbac_hierarchy.md#57:0"
+      ]
+    },
+    {
+      "question": 14,
+      "bm25": [
+        "marketing/marketing_rbac_hierarchy.md#541:0",
+        "marketing/marketing_rbac_hierarchy.md#548:0",
+        "marketing/marketing_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "marketing/marketing_rbac_hierarchy.md#541:0",
+        "marketing/marketing_rbac_hierarchy.md#530:0",
+        "marketing/marketing_rbac_hierarchy.md#519:0"
+      ]
+    },
+    {
+      "question": 15,
+      "bm25": [
+        "operations/operations_rbac_hierarchy.md#13:0",
+        "operations/operations_rbac_hierarchy.md#277:0",
+        "operations/operations_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "operations/operations_rbac_hierarchy.md#387:0",
+        "operations/operations_rbac_hierarchy.md#332:0",
+        "operations/operations_rbac_hierarchy.md#409:0"
+      ]
+    },
+    {
+      "question": 16,
+      "bm25": [
+        "operations/operations_rbac_hierarchy.md#541:0",
+        "operations/operations_rbac_hierarchy.md#548:0",
+        "operations/operations_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "operations/operations_rbac_hierarchy.md#541:0",
+        "operations/operations_rbac_hierarchy.md#519:0",
+        "operations/operations_rbac_hierarchy.md#530:0"
+      ]
+    },
+    {
+      "question": 17,
+      "bm25": [
+        "product/product_rbac_hierarchy.md#2:0",
+        "product/product_rbac_hierarchy.md#277:0",
+        "product/product_rbac_hierarchy.md#112:0"
+      ],
+      "vector": [
+        "product/product_rbac_hierarchy.md#57:0",
+        "product/product_rbac_hierarchy.md#332:0",
+        "product/product_rbac_hierarchy.md#365:0"
+      ]
+    },
+    {
+      "question": 18,
+      "bm25": [
+        "product/product_rbac_hierarchy.md#541:0",
+        "product/product_rbac_hierarchy.md#548:0",
+        "product/product_rbac_hierarchy.md#244:0"
+      ],
+      "vector": [
+        "product/product_rbac_hierarchy.md#541:0",
+        "product/product_rbac_hierarchy.md#486:0",
+        "product/product_rbac_hierarchy.md#255:0"
+      ]
+    },
+    {
+      "question": 19,
+      "bm25": [
+        "sales/sales_rbac_hierarchy.md#2:0",
+        "sales/sales_rbac_hierarchy.md#222:0",
+        "sales/sales_rbac_hierarchy.md#277:0"
+      ],
+      "vector": [
+        "sales/sales_rbac_hierarchy.md#332:0",
+        "sales/sales_rbac_hierarchy.md#57:0",
+        "sales/sales_rbac_hierarchy.md#222:0"
+      ]
+    },
+    {
+      "question": 20,
+      "bm25": [
+        "sales/sales_rbac_hierarchy.md#530:0",
+        "sales/sales_rbac_hierarchy.md#537:0",
+        "sales/sales_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "sales/sales_rbac_hierarchy.md#530:0",
+        "sales/sales_rbac_hierarchy.md#519:0",
+        "marketing/marketing_rbac_hierarchy.md#519:0"
+      ]
+    },
+    {
+      "question": 21,
+      "bm25": [
+        "security/security_rbac_hierarchy.md#2:0",
+        "product/product_rbac_hierarchy.md#35:0",
+        "security/security_rbac_hierarchy.md#277:0"
+      ],
+      "vector": [
+        "product/product_rbac_hierarchy.md#57:0",
+        "it_support/it_support_rbac_hierarchy.md#57:0",
+        "security/security_rbac_hierarchy.md#57:0"
+      ]
+    },
+    {
+      "question": 22,
+      "bm25": [
+        "security/security_rbac_hierarchy.md#541:0",
+        "security/security_rbac_hierarchy.md#548:0",
+        "security/security_rbac_hierarchy.md#497:0"
+      ],
+      "vector": [
+        "security/security_rbac_hierarchy.md#541:0",
+        "security/security_rbac_hierarchy.md#530:0",
+        "security/security_rbac_hierarchy.md#497:0"
+      ]
+    },
+    {
+      "question": 23,
+      "bm25": [
+        "general/employee_handbook.md#12:0",
+        "general/employee_handbook.md#13:0",
+        "general/employee_handbook.md#34:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#12:0",
+        "general/employee_handbook.md#13:0",
+        "general/employee_handbook.md#12:120"
+      ]
+    },
+    {
+      "question": 24,
+      "bm25": [
+        "general/employee_handbook.md#13:0",
+        "general/employee_handbook.md#18:0",
+        "general/employee_handbook.md#65:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#13:0",
+        "general/employee_handbook.md#68:0",
+        "general/employee_handbook.md#65:0"
+      ]
+    },
+    {
+      "question": 25,
+      "bm25": [
+        "general/employee_handbook.md#23:0",
+        "operations/operations_rbac_hierarchy.md#173:0",
+        "operations/operations_rbac_hierarchy.md#184:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#23:0",
+        "general/employee_handbook.md#70:0",
+        "general/employee_handbook.md#67:0"
+      ]
+    },
+    {
+      "question": 26,
+      "bm25": [
+        "general/employee_handbook.md#20:0",
+        "general/employee_handbook.md#26:0",
+        "general/employee_handbook.md#4:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#26:0",
+        "general/employee_handbook.md#40:0",
+        "general/employee_handbook.md#36:0"
+      ]
+    },
+    {
+      "question": 27,
+      "bm25": [
+        "general/employee_handbook.md#15:0",
+        "general/employee_handbook.md#68:0",
+        "general/employee_handbook.md#29:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#29:0",
+        "general/employee_handbook.md#17:0",
+        "general/employee_handbook.md#70:0"
+      ]
+    },
+    {
+      "question": 28,
+      "bm25": [
+        "general/employee_handbook.md#31:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#31:0",
+        "data_science/data_science_rbac_hierarchy.md#469:0",
+        "data_science/data_science_rbac_hierarchy.md#458:0"
+      ]
+    },
+    {
+      "question": 29,
+      "bm25": [
+        "general/employee_handbook.md#34:0",
+        "general/employee_handbook.md#33:0",
+        "general/employee_handbook.md#37:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#34:0",
+        "general/employee_handbook.md#32:0",
+        "general/employee_handbook.md#33:0"
+      ]
+    },
+    {
+      "question": 30,
+      "bm25": [
+        "general/employee_handbook.md#29:0",
+        "general/employee_handbook.md#55:0",
+        "general/employee_handbook.md#13:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#36:0",
+        "general/employee_handbook.md#34:0",
+        "general/employee_handbook.md#40:0"
+      ]
+    },
+    {
+      "question": 31,
+      "bm25": [
+        "general/employee_handbook.md#40:0",
+        "general/employee_handbook.md#41:0",
+        "general/employee_handbook.md#42:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#40:0",
+        "general/employee_handbook.md#41:0",
+        "general/employee_handbook.md#42:0"
+      ]
+    },
+    {
+      "question": 32,
+      "bm25": [
+        "general/employee_handbook.md#38:0",
+        "general/employee_handbook.md#47:0",
+        "general/employee_handbook.md#45:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#47:0",
+        "general/employee_handbook.md#45:0",
+        "Finance/finance_rbac_hierarchy.md#195:0"
+      ]
+    },
+    {
+      "question": 33,
+      "bm25": [
+        "general/employee_handbook.md#49:0",
+        "general/employee_handbook.md#37:0",
+        "general/employee_handbook.md#48:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#49:0",
+        "general/employee_handbook.md#48:0",
+        "general/employee_handbook.md#37:0"
+      ]
+    },
+    {
+      "question": 34,
+      "bm25": [
+        "data_science/data_science_rbac_hierarchy.md#64:0",
+        "data_science/data_science_rbac_hierarchy.md#75:0",
+        "data_science/data_science_rbac_hierarchy.md#86:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#55:0",
+        "data_science/data_science_rbac_hierarchy.md#108:0",
+        "data_science/data_science_rbac_hierarchy.md#262:0"
+      ]
+    },
+    {
+      "question": 35,
+      "bm25": [
+        "general/employee_handbook.md#57:0",
+        "HR/hr_rbac_hierarchy.md#465:0",
+        "HR/hr_rbac_hierarchy.md#222:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#57:0",
+        "general/employee_handbook.md#55:0",
+        "general/employee_handbook.md#53:0"
+      ]
+    },
+    {
+      "question": 36,
+      "bm25": [
+        "general/employee_handbook.md#59:0",
+        "legal/legal_rbac_hierarchy.md#155:0",
+        "legal/legal_rbac_hierarchy.md#199:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#59:0",
+        "general/employee_handbook.md#13:0",
+        "general/employee_handbook.md#64:0"
+      ]
+    },
+    {
+      "question": 37,
+      "bm25": [
+        "general/employee_handbook.md#62:0",
+        "general/employee_handbook.md#17:0",
+        "general/employee_handbook.md#18:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#62:0",
+        "general/employee_handbook.md#42:0",
+        "operations/operations_rbac_hierarchy.md#12:0"
+      ]
+    },
+    {
+      "question": 38,
+      "bm25": [
+        "general/employee_handbook.md#64:0",
+        "general/employee_handbook.md#69:0",
+        "Finance/quarterly_financial_report.md#19:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#64:0",
+        "general/employee_handbook.md#12:120",
+        "general/employee_handbook.md#12:0"
+      ]
+    },
+    {
+      "question": 39,
+      "bm25": [
+        "general/employee_handbook.md#65:0",
+        "general/employee_handbook.md#17:0",
+        "general/employee_handbook.md#15:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#17:0",
+        "general/employee_handbook.md#15:0",
+        "general/employee_handbook.md#29:0"
+      ]
+    },
+    {
+      "question": 40,
+      "bm25": [
+        "general/employee_handbook.md#69:0",
+        "general/employee_handbook.md#0:0",
+        "general/employee_handbook.md#8:0"
+      ],
+      "vector": [
+        "general/employee_handbook.md#69:0",
+        "general/employee_handbook.md#32:0",
+        "general/employee_handbook.md#8:0"
+      ]
+    },
+    {
+      "question": 41,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/quarterly_financial_report.md#18:0",
+        "Finance/quarterly_financial_report.md#13:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#8:0",
+        "general/employee_handbook.md#33:0",
+        "Finance/financial_summary.md#0:960"
+      ]
+    },
+    {
+      "question": 42,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#6:0",
+        "Finance/financial_summary.md#0:360",
+        "Finance/financial_summary.md#0:600"
+      ],
+      "vector": [
+        "Finance/financial_summary.md#0:360",
+        "general/employee_handbook.md#36:0",
+        "general/employee_handbook.md#40:0"
+      ]
+    },
+    {
+      "question": 43,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/quarterly_financial_report.md#13:0",
+        "Finance/quarterly_financial_report.md#3:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#8:0",
+        "Finance/quarterly_financial_report.md#18:0",
+        "Finance/quarterly_financial_report.md#20:0"
+      ]
+    },
+    {
+      "question": 44,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#11:0",
+        "Finance/quarterly_financial_report.md#9:0",
+        "Finance/quarterly_financial_report.md#8:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#11:0",
+        "Finance/quarterly_financial_report.md#8:0",
+        "Finance/quarterly_financial_report.md#18:0"
+      ]
+    },
+    {
+      "question": 45,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/financial_summary.md#0:0",
+        "Finance/quarterly_financial_report.md#18:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#18:0",
+        "Finance/quarterly_financial_report.md#8:0",
+        "Finance/quarterly_financial_report.md#3:0"
+      ]
+    },
+    {
+      "question": 46,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#16:0",
+        "Finance/financial_summary.md#0:600",
+        "general/employee_handbook.md#36:0"
+      ],
+      "vector": [
+        "Finance/financial_summary.md#0:600",
+        "Finance/financial_summary.md#0:360",
+        "Finance/quarterly_financial_report.md#18:0"
+      ]
+    },
+    {
+      "question": 47,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/quarterly_financial_report.md#18:0",
+        "Finance/quarterly_financial_report.md#13:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#18:0",
+        "Finance/quarterly_financial_report.md#17:0",
+        "Finance/quarterly_financial_report.md#8:0"
+      ]
+    },
+    {
+      "question": 48,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#21:0",
+        "Finance/quarterly_financial_report.md#6:0",
+        "Finance/quarterly_financial_report.md#18:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#21:0",
+        "Finance/financial_summary.md#0:120",
+        "Finance/quarterly_financial_report.md#16:0"
+      ]
+    },
+    {
+      "question": 49,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#0:0",
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/financial_summary.md#0:0"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#1:0",
+        "Finance/quarterly_financial_report.md#0:0",
+        "Finance/quarterly_financial_report.md#22:0"
+      ]
+    },
+    {
+      "question": 50,
+      "bm25": [
+        "Finance/quarterly_financial_report.md#23:0",
+        "Finance/quarterly_financial_report.md#11:0",
+        "Finance/quarterly_financial_report.md#22:120"
+      ],
+      "vector": [
+        "Finance/quarterly_financial_report.md#23:0",
+        "Finance/quarterly_financial_report.md#3:0",
+        "Finance/quarterly_financial_report.md#18:0"
+      ]
+    },
+    {
+      "question": 51,
+      "bm25": [
+        "marketing/marketing_report_q1_2024.md#9:0",
+        "marketing/marketing_report_q1_2024.md#5:0",
+        "marketing/market_report_q4_2024.md#8:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q1_2024.md#9:0",
+        "marketing/marketing_report_2024.md#0:240",
+        "marketing/market_report_q4_2024.md#8:0"
+      ]
+    },
+    {
+      "question": 52,
+      "bm25": [
+        "marketing/marketing_report_q1_2024.md#4:0",
+        "general/employee_handbook.md#9:0",
+        "marketing/market_report_q4_2024.md#4:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q1_2024.md#4:0",
+        "marketing/market_report_q4_2024.md#4:0",
+        "marketing/marketing_report_q3_2024.md#4:0"
+      ]
+    },
+    {
+      "question": 53,
+      "bm25": [
+        "marketing/marketing_report_q1_2024.md#7:0",
+        "marketing/marketing_report_q3_2024.md#5:120",
+        "marketing/marketing_report_q2_2024.md#8:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q1_2024.md#5:0",
+        "marketing/marketing_report_q1_2024.md#5:120",
+        "marketing/marketing_report_q1_2024.md#7:0"
+      ]
+    },
+    {
+      "question": 54,
+      "bm25": [
+        "marketing/marketing_report_q2_2024.md#8:0",
+        "marketing/marketing_report_q2_2024.md#11:0",
+        "marketing/marketing_report_q2_2024.md#5:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q2_2024.md#8:0",
+        "marketing/marketing_report_q2_2024.md#12:0",
+        "marketing/marketing_report_q2_2024.md#1:0"
+      ]
+    },
+    {
+      "question": 55,
+      "bm25": [
+        "marketing/market_report_q4_2024.md#11:0",
+        "marketing/marketing_report_q3_2024.md#4:0",
+        "marketing/marketing_report_q1_2024.md#10:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q2_2024.md#10:0",
+        "marketing/marketing_report_q2_2024.md#4:0",
+        "marketing/marketing_report_q1_2024.md#10:0"
+      ]
+    },
+    {
+      "question": 56,
+      "bm25": [
+        "marketing/marketing_report_q3_2024.md#7:0",
+        "marketing/marketing_report_q3_2024.md#8:0",
+        "marketing/marketing_report_q3_2024.md#2:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q3_2024.md#8:0",
+        "marketing/marketing_report_q3_2024.md#2:0",
+        "marketing/marketing_report_q3_2024.md#5:120"
+      ]
+    },
+    {
+      "question": 57,
+      "bm25": [
+        "marketing/marketing_report_q3_2024.md#7:0",
+        "marketing/market_report_q4_2024.md#9:0",
+        "marketing/marketing_report_q1_2024.md#8:0"
+      ],
+      "vector": [
+        "marketing/market_report_q4_2024.md#9:0",
+        "marketing/marketing_report_q3_2024.md#7:0",
+        "marketing/marketing_report_q3_2024.md#9:0"
+      ]
+    },
+    {
+      "question": 58,
+      "bm25": [
+        "marketing/marketing_report_q3_2024.md#3:0",
+        "marketing/market_report_q4_2024.md#9:0",
+        "marketing/marketing_report_q1_2024.md#3:0"
+      ],
+      "vector": [
+        "marketing/marketing_report_q3_2024.md#3:0",
+        "marketing/market_report_q4_2024.md#1:0",
+        "marketing/marketing_report_q3_2024.md#2:0"
+      ]
+    },
+    {
+      "question": 59,
+      "bm25": [
+        "marketing/marketing_report_q1_2024.md#4:0",
+        "marketing/marketing_report_q2_2024.md#4:0",
+        "marketing/marketing_report_q3_2024.md#4:0"
+      ],
+      "vector": [
+        "marketing/market_report_q4_2024.md#3:0",
+        "marketing/market_report_q4_2024.md#2:0",
+        "marketing/market_report_q4_2024.md#10:0"
+      ]
+    },
+    {
+      "question": 60,
+      "bm25": [
+        "marketing/market_report_q4_2024.md#8:0",
+        "marketing/marketing_report_q3_2024.md#5:120",
+        "marketing/marketing_report_2024.md#0:240"
+      ],
+      "vector": [
+        "marketing/market_report_q4_2024.md#3:0",
+        "marketing/market_report_q4_2024.md#12:0",
+        "marketing/marketing_rbac_hierarchy.md#299:0"
+      ]
+    }
+  ],
+  "timings": [
+    {
+      "round": 1,
+      "question": 27,
+      "ns": 580250
+    },
+    {
+      "round": 1,
+      "question": 29,
+      "ns": 363292
+    },
+    {
+      "round": 1,
+      "question": 39,
+      "ns": 643834
+    },
+    {
+      "round": 1,
+      "question": 44,
+      "ns": 374292
+    },
+    {
+      "round": 1,
+      "question": 8,
+      "ns": 1009792
+    },
+    {
+      "round": 1,
+      "question": 4,
+      "ns": 274750
+    },
+    {
+      "round": 1,
+      "question": 52,
+      "ns": 636041
+    },
+    {
+      "round": 1,
+      "question": 3,
+      "ns": 292833
+    },
+    {
+      "round": 1,
+      "question": 5,
+      "ns": 1400791
+    },
+    {
+      "round": 1,
+      "question": 13,
+      "ns": 659375
+    },
+    {
+      "round": 1,
+      "question": 19,
+      "ns": 618167
+    },
+    {
+      "round": 1,
+      "question": 37,
+      "ns": 348292
+    },
+    {
+      "round": 1,
+      "question": 20,
+      "ns": 478417
+    },
+    {
+      "round": 1,
+      "question": 12,
+      "ns": 348750
+    },
+    {
+      "round": 1,
+      "question": 6,
+      "ns": 1344125
+    },
+    {
+      "round": 1,
+      "question": 45,
+      "ns": 222292
+    },
+    {
+      "round": 1,
+      "question": 26,
+      "ns": 413833
+    },
+    {
+      "round": 1,
+      "question": 25,
+      "ns": 264125
+    },
+    {
+      "round": 1,
+      "question": 1,
+      "ns": 358792
+    },
+    {
+      "round": 1,
+      "question": 43,
+      "ns": 303084
+    },
+    {
+      "round": 1,
+      "question": 24,
+      "ns": 453917
+    },
+    {
+      "round": 1,
+      "question": 40,
+      "ns": 1015959
+    },
+    {
+      "round": 1,
+      "question": 11,
+      "ns": 354500
+    },
+    {
+      "round": 1,
+      "question": 59,
+      "ns": 412583
+    },
+    {
+      "round": 1,
+      "question": 49,
+      "ns": 501792
+    },
+    {
+      "round": 1,
+      "question": 41,
+      "ns": 201500
+    },
+    {
+      "round": 1,
+      "question": 30,
+      "ns": 291083
+    },
+    {
+      "round": 1,
+      "question": 34,
+      "ns": 1296792
+    },
+    {
+      "round": 1,
+      "question": 9,
+      "ns": 1199875
+    },
+    {
+      "round": 1,
+      "question": 28,
+      "ns": 1054000
+    },
+    {
+      "round": 1,
+      "question": 57,
+      "ns": 795833
+    },
+    {
+      "round": 1,
+      "question": 50,
+      "ns": 464208
+    },
+    {
+      "round": 1,
+      "question": 33,
+      "ns": 474417
+    },
+    {
+      "round": 1,
+      "question": 7,
+      "ns": 1550458
+    },
+    {
+      "round": 1,
+      "question": 47,
+      "ns": 223000
+    },
+    {
+      "round": 1,
+      "question": 46,
+      "ns": 435375
+    },
+    {
+      "round": 1,
+      "question": 60,
+      "ns": 783209
+    },
+    {
+      "round": 1,
+      "question": 2,
+      "ns": 277500
+    },
+    {
+      "round": 1,
+      "question": 10,
+      "ns": 1290125
+    },
+    {
+      "round": 1,
+      "question": 16,
+      "ns": 326042
+    },
+    {
+      "round": 1,
+      "question": 53,
+      "ns": 724458
+    },
+    {
+      "round": 1,
+      "question": 22,
+      "ns": 1175292
+    },
+    {
+      "round": 1,
+      "question": 42,
+      "ns": 335250
+    },
+    {
+      "round": 1,
+      "question": 56,
+      "ns": 763000
+    },
+    {
+      "round": 1,
+      "question": 35,
+      "ns": 357084
+    },
+    {
+      "round": 1,
+      "question": 21,
+      "ns": 1459209
+    },
+    {
+      "round": 1,
+      "question": 51,
+      "ns": 930500
+    },
+    {
+      "round": 1,
+      "question": 31,
+      "ns": 335542
+    },
+    {
+      "round": 1,
+      "question": 58,
+      "ns": 635209
+    },
+    {
+      "round": 1,
+      "question": 55,
+      "ns": 368667
+    },
+    {
+      "round": 1,
+      "question": 17,
+      "ns": 1381459
+    },
+    {
+      "round": 1,
+      "question": 38,
+      "ns": 464084
+    },
+    {
+      "round": 1,
+      "question": 32,
+      "ns": 317791
+    },
+    {
+      "round": 1,
+      "question": 36,
+      "ns": 301333
+    },
+    {
+      "round": 1,
+      "question": 23,
+      "ns": 421041
+    },
+    {
+      "round": 1,
+      "question": 18,
+      "ns": 1320792
+    },
+    {
+      "round": 1,
+      "question": 48,
+      "ns": 522625
+    },
+    {
+      "round": 1,
+      "question": 54,
+      "ns": 591583
+    },
+    {
+      "round": 1,
+      "question": 14,
+      "ns": 513458
+    },
+    {
+      "round": 1,
+      "question": 15,
+      "ns": 400708
+    },
+    {
+      "round": 2,
+      "question": 56,
+      "ns": 719125
+    },
+    {
+      "round": 2,
+      "question": 54,
+      "ns": 514000
+    },
+    {
+      "round": 2,
+      "question": 1,
+      "ns": 374041
+    },
+    {
+      "round": 2,
+      "question": 18,
+      "ns": 1256250
+    },
+    {
+      "round": 2,
+      "question": 52,
+      "ns": 636291
+    },
+    {
+      "round": 2,
+      "question": 43,
+      "ns": 314792
+    },
+    {
+      "round": 2,
+      "question": 11,
+      "ns": 394375
+    },
+    {
+      "round": 2,
+      "question": 16,
+      "ns": 290292
+    },
+    {
+      "round": 2,
+      "question": 37,
+      "ns": 319459
+    },
+    {
+      "round": 2,
+      "question": 32,
+      "ns": 306333
+    },
+    {
+      "round": 2,
+      "question": 29,
+      "ns": 361083
+    },
+    {
+      "round": 2,
+      "question": 30,
+      "ns": 301375
+    },
+    {
+      "round": 2,
+      "question": 39,
+      "ns": 648625
+    },
+    {
+      "round": 2,
+      "question": 20,
+      "ns": 478250
+    },
+    {
+      "round": 2,
+      "question": 45,
+      "ns": 207500
+    },
+    {
+      "round": 2,
+      "question": 38,
+      "ns": 407083
+    },
+    {
+      "round": 2,
+      "question": 51,
+      "ns": 881916
+    },
+    {
+      "round": 2,
+      "question": 55,
+      "ns": 354708
+    },
+    {
+      "round": 2,
+      "question": 21,
+      "ns": 1495083
+    },
+    {
+      "round": 2,
+      "question": 12,
+      "ns": 326209
+    },
+    {
+      "round": 2,
+      "question": 42,
+      "ns": 312917
+    },
+    {
+      "round": 2,
+      "question": 9,
+      "ns": 1219708
+    },
+    {
+      "round": 2,
+      "question": 22,
+      "ns": 1329500
+    },
+    {
+      "round": 2,
+      "question": 24,
+      "ns": 512917
+    },
+    {
+      "round": 2,
+      "question": 58,
+      "ns": 738083
+    },
+    {
+      "round": 2,
+      "question": 14,
+      "ns": 512791
+    },
+    {
+      "round": 2,
+      "question": 25,
+      "ns": 315292
+    },
+    {
+      "round": 2,
+      "question": 57,
+      "ns": 745667
+    },
+    {
+      "round": 2,
+      "question": 35,
+      "ns": 348500
+    },
+    {
+      "round": 2,
+      "question": 17,
+      "ns": 1602000
+    },
+    {
+      "round": 2,
+      "question": 40,
+      "ns": 1028125
+    },
+    {
+      "round": 2,
+      "question": 27,
+      "ns": 585208
+    },
+    {
+      "round": 2,
+      "question": 48,
+      "ns": 562333
+    },
+    {
+      "round": 2,
+      "question": 7,
+      "ns": 1425083
+    },
+    {
+      "round": 2,
+      "question": 28,
+      "ns": 957459
+    },
+    {
+      "round": 2,
+      "question": 60,
+      "ns": 804750
+    },
+    {
+      "round": 2,
+      "question": 49,
+      "ns": 523459
+    },
+    {
+      "round": 2,
+      "question": 8,
+      "ns": 1079917
+    },
+    {
+      "round": 2,
+      "question": 10,
+      "ns": 1236583
+    },
+    {
+      "round": 2,
+      "question": 36,
+      "ns": 291375
+    },
+    {
+      "round": 2,
+      "question": 19,
+      "ns": 662375
+    },
+    {
+      "round": 2,
+      "question": 53,
+      "ns": 714542
+    },
+    {
+      "round": 2,
+      "question": 13,
+      "ns": 624458
+    },
+    {
+      "round": 2,
+      "question": 3,
+      "ns": 390000
+    },
+    {
+      "round": 2,
+      "question": 44,
+      "ns": 403375
+    },
+    {
+      "round": 2,
+      "question": 4,
+      "ns": 271458
+    },
+    {
+      "round": 2,
+      "question": 50,
+      "ns": 428875
+    },
+    {
+      "round": 2,
+      "question": 33,
+      "ns": 468166
+    },
+    {
+      "round": 2,
+      "question": 5,
+      "ns": 1502541
+    },
+    {
+      "round": 2,
+      "question": 6,
+      "ns": 1321959
+    },
+    {
+      "round": 2,
+      "question": 59,
+      "ns": 407834
+    },
+    {
+      "round": 2,
+      "question": 41,
+      "ns": 216292
+    },
+    {
+      "round": 2,
+      "question": 23,
+      "ns": 410500
+    },
+    {
+      "round": 2,
+      "question": 34,
+      "ns": 1297542
+    },
+    {
+      "round": 2,
+      "question": 2,
+      "ns": 281958
+    },
+    {
+      "round": 2,
+      "question": 15,
+      "ns": 398167
+    },
+    {
+      "round": 2,
+      "question": 26,
+      "ns": 409375
+    },
+    {
+      "round": 2,
+      "question": 47,
+      "ns": 204875
+    },
+    {
+      "round": 2,
+      "question": 46,
+      "ns": 426125
+    },
+    {
+      "round": 2,
+      "question": 31,
+      "ns": 306458
+    },
+    {
+      "round": 3,
+      "question": 44,
+      "ns": 366917
+    },
+    {
+      "round": 3,
+      "question": 33,
+      "ns": 468833
+    },
+    {
+      "round": 3,
+      "question": 32,
+      "ns": 305958
+    },
+    {
+      "round": 3,
+      "question": 53,
+      "ns": 721042
+    },
+    {
+      "round": 3,
+      "question": 59,
+      "ns": 382584
+    },
+    {
+      "round": 3,
+      "question": 19,
+      "ns": 634458
+    },
+    {
+      "round": 3,
+      "question": 11,
+      "ns": 397958
+    },
+    {
+      "round": 3,
+      "question": 6,
+      "ns": 1317541
+    },
+    {
+      "round": 3,
+      "question": 3,
+      "ns": 307458
+    },
+    {
+      "round": 3,
+      "question": 58,
+      "ns": 644833
+    },
+    {
+      "round": 3,
+      "question": 4,
+      "ns": 261958
+    },
+    {
+      "round": 3,
+      "question": 17,
+      "ns": 1401792
+    },
+    {
+      "round": 3,
+      "question": 35,
+      "ns": 304208
+    },
+    {
+      "round": 3,
+      "question": 46,
+      "ns": 517084
+    },
+    {
+      "round": 3,
+      "question": 48,
+      "ns": 553875
+    },
+    {
+      "round": 3,
+      "question": 25,
+      "ns": 323208
+    },
+    {
+      "round": 3,
+      "question": 22,
+      "ns": 1263958
+    },
+    {
+      "round": 3,
+      "question": 55,
+      "ns": 444292
+    },
+    {
+      "round": 3,
+      "question": 21,
+      "ns": 1441959
+    },
+    {
+      "round": 3,
+      "question": 56,
+      "ns": 762708
+    },
+    {
+      "round": 3,
+      "question": 10,
+      "ns": 1265709
+    },
+    {
+      "round": 3,
+      "question": 1,
+      "ns": 390125
+    },
+    {
+      "round": 3,
+      "question": 26,
+      "ns": 414208
+    },
+    {
+      "round": 3,
+      "question": 47,
+      "ns": 212416
+    },
+    {
+      "round": 3,
+      "question": 2,
+      "ns": 272333
+    },
+    {
+      "round": 3,
+      "question": 36,
+      "ns": 296750
+    },
+    {
+      "round": 3,
+      "question": 8,
+      "ns": 1069708
+    },
+    {
+      "round": 3,
+      "question": 45,
+      "ns": 211500
+    },
+    {
+      "round": 3,
+      "question": 30,
+      "ns": 307542
+    },
+    {
+      "round": 3,
+      "question": 42,
+      "ns": 319709
+    },
+    {
+      "round": 3,
+      "question": 9,
+      "ns": 1238916
+    },
+    {
+      "round": 3,
+      "question": 14,
+      "ns": 535583
+    },
+    {
+      "round": 3,
+      "question": 15,
+      "ns": 389750
+    },
+    {
+      "round": 3,
+      "question": 39,
+      "ns": 654125
+    },
+    {
+      "round": 3,
+      "question": 20,
+      "ns": 479958
+    },
+    {
+      "round": 3,
+      "question": 57,
+      "ns": 693083
+    },
+    {
+      "round": 3,
+      "question": 7,
+      "ns": 1371750
+    },
+    {
+      "round": 3,
+      "question": 51,
+      "ns": 892875
+    },
+    {
+      "round": 3,
+      "question": 29,
+      "ns": 380833
+    },
+    {
+      "round": 3,
+      "question": 60,
+      "ns": 742083
+    },
+    {
+      "round": 3,
+      "question": 40,
+      "ns": 1123000
+    },
+    {
+      "round": 3,
+      "question": 13,
+      "ns": 673666
+    },
+    {
+      "round": 3,
+      "question": 37,
+      "ns": 361375
+    },
+    {
+      "round": 3,
+      "question": 28,
+      "ns": 1018541
+    },
+    {
+      "round": 3,
+      "question": 52,
+      "ns": 654875
+    },
+    {
+      "round": 3,
+      "question": 31,
+      "ns": 322875
+    },
+    {
+      "round": 3,
+      "question": 50,
+      "ns": 473959
+    },
+    {
+      "round": 3,
+      "question": 5,
+      "ns": 1450625
+    },
+    {
+      "round": 3,
+      "question": 43,
+      "ns": 321875
+    },
+    {
+      "round": 3,
+      "question": 49,
+      "ns": 502834
+    },
+    {
+      "round": 3,
+      "question": 23,
+      "ns": 442041
+    },
+    {
+      "round": 3,
+      "question": 18,
+      "ns": 1276541
+    },
+    {
+      "round": 3,
+      "question": 38,
+      "ns": 421750
+    },
+    {
+      "round": 3,
+      "question": 12,
+      "ns": 345000
+    },
+    {
+      "round": 3,
+      "question": 41,
+      "ns": 205542
+    },
+    {
+      "round": 3,
+      "question": 34,
+      "ns": 1317125
+    },
+    {
+      "round": 3,
+      "question": 24,
+      "ns": 451708
+    },
+    {
+      "round": 3,
+      "question": 16,
+      "ns": 294917
+    },
+    {
+      "round": 3,
+      "question": 54,
+      "ns": 569625
+    },
+    {
+      "round": 3,
+      "question": 27,
+      "ns": 546792
+    },
+    {
+      "round": 4,
+      "question": 17,
+      "ns": 1396875
+    },
+    {
+      "round": 4,
+      "question": 30,
+      "ns": 303209
+    },
+    {
+      "round": 4,
+      "question": 13,
+      "ns": 661083
+    },
+    {
+      "round": 4,
+      "question": 21,
+      "ns": 1427917
+    },
+    {
+      "round": 4,
+      "question": 22,
+      "ns": 1254875
+    },
+    {
+      "round": 4,
+      "question": 41,
+      "ns": 249625
+    },
+    {
+      "round": 4,
+      "question": 4,
+      "ns": 308292
+    },
+    {
+      "round": 4,
+      "question": 31,
+      "ns": 356417
+    },
+    {
+      "round": 4,
+      "question": 58,
+      "ns": 720541
+    },
+    {
+      "round": 4,
+      "question": 47,
+      "ns": 216000
+    },
+    {
+      "round": 4,
+      "question": 54,
+      "ns": 551750
+    },
+    {
+      "round": 4,
+      "question": 39,
+      "ns": 661791
+    },
+    {
+      "round": 4,
+      "question": 56,
+      "ns": 713125
+    },
+    {
+      "round": 4,
+      "question": 14,
+      "ns": 494042
+    },
+    {
+      "round": 4,
+      "question": 57,
+      "ns": 696959
+    },
+    {
+      "round": 4,
+      "question": 28,
+      "ns": 1102750
+    },
+    {
+      "round": 4,
+      "question": 44,
+      "ns": 416959
+    },
+    {
+      "round": 4,
+      "question": 10,
+      "ns": 1345750
+    },
+    {
+      "round": 4,
+      "question": 33,
+      "ns": 463000
+    },
+    {
+      "round": 4,
+      "question": 51,
+      "ns": 917125
+    },
+    {
+      "round": 4,
+      "question": 18,
+      "ns": 1303583
+    },
+    {
+      "round": 4,
+      "question": 2,
+      "ns": 289708
+    },
+    {
+      "round": 4,
+      "question": 32,
+      "ns": 310917
+    },
+    {
+      "round": 4,
+      "question": 6,
+      "ns": 1305667
+    },
+    {
+      "round": 4,
+      "question": 40,
+      "ns": 985417
+    },
+    {
+      "round": 4,
+      "question": 16,
+      "ns": 304333
+    },
+    {
+      "round": 4,
+      "question": 19,
+      "ns": 662417
+    },
+    {
+      "round": 4,
+      "question": 27,
+      "ns": 591459
+    },
+    {
+      "round": 4,
+      "question": 59,
+      "ns": 401958
+    },
+    {
+      "round": 4,
+      "question": 48,
+      "ns": 526958
+    },
+    {
+      "round": 4,
+      "question": 55,
+      "ns": 363500
+    },
+    {
+      "round": 4,
+      "question": 15,
+      "ns": 381667
+    },
+    {
+      "round": 4,
+      "question": 43,
+      "ns": 315083
+    },
+    {
+      "round": 4,
+      "question": 38,
+      "ns": 412542
+    },
+    {
+      "round": 4,
+      "question": 29,
+      "ns": 392959
+    },
+    {
+      "round": 4,
+      "question": 1,
+      "ns": 369833
+    },
+    {
+      "round": 4,
+      "question": 36,
+      "ns": 298958
+    },
+    {
+      "round": 4,
+      "question": 60,
+      "ns": 770375
+    },
+    {
+      "round": 4,
+      "question": 24,
+      "ns": 454667
+    },
+    {
+      "round": 4,
+      "question": 53,
+      "ns": 728292
+    },
+    {
+      "round": 4,
+      "question": 42,
+      "ns": 304041
+    },
+    {
+      "round": 4,
+      "question": 49,
+      "ns": 493792
+    },
+    {
+      "round": 4,
+      "question": 52,
+      "ns": 636125
+    },
+    {
+      "round": 4,
+      "question": 26,
+      "ns": 403416
+    },
+    {
+      "round": 4,
+      "question": 45,
+      "ns": 204500
+    },
+    {
+      "round": 4,
+      "question": 37,
+      "ns": 337625
+    },
+    {
+      "round": 4,
+      "question": 5,
+      "ns": 1555500
+    },
+    {
+      "round": 4,
+      "question": 11,
+      "ns": 397292
+    },
+    {
+      "round": 4,
+      "question": 35,
+      "ns": 343167
+    },
+    {
+      "round": 4,
+      "question": 8,
+      "ns": 1066500
+    },
+    {
+      "round": 4,
+      "question": 12,
+      "ns": 322541
+    },
+    {
+      "round": 4,
+      "question": 23,
+      "ns": 405958
+    },
+    {
+      "round": 4,
+      "question": 25,
+      "ns": 273125
+    },
+    {
+      "round": 4,
+      "question": 9,
+      "ns": 1233917
+    },
+    {
+      "round": 4,
+      "question": 34,
+      "ns": 1292958
+    },
+    {
+      "round": 4,
+      "question": 7,
+      "ns": 1341292
+    },
+    {
+      "round": 4,
+      "question": 50,
+      "ns": 491625
+    },
+    {
+      "round": 4,
+      "question": 3,
+      "ns": 336084
+    },
+    {
+      "round": 4,
+      "question": 20,
+      "ns": 617667
+    },
+    {
+      "round": 4,
+      "question": 46,
+      "ns": 454708
+    },
+    {
+      "round": 5,
+      "question": 17,
+      "ns": 1664542
+    },
+    {
+      "round": 5,
+      "question": 35,
+      "ns": 327583
+    },
+    {
+      "round": 5,
+      "question": 10,
+      "ns": 1298916
+    },
+    {
+      "round": 5,
+      "question": 7,
+      "ns": 1403500
+    },
+    {
+      "round": 5,
+      "question": 28,
+      "ns": 971709
+    },
+    {
+      "round": 5,
+      "question": 57,
+      "ns": 818875
+    },
+    {
+      "round": 5,
+      "question": 39,
+      "ns": 661917
+    },
+    {
+      "round": 5,
+      "question": 46,
+      "ns": 451833
+    },
+    {
+      "round": 5,
+      "question": 22,
+      "ns": 1207791
+    },
+    {
+      "round": 5,
+      "question": 19,
+      "ns": 707292
+    },
+    {
+      "round": 5,
+      "question": 58,
+      "ns": 655416
+    },
+    {
+      "round": 5,
+      "question": 42,
+      "ns": 327000
+    },
+    {
+      "round": 5,
+      "question": 11,
+      "ns": 413459
+    },
+    {
+      "round": 5,
+      "question": 38,
+      "ns": 436250
+    },
+    {
+      "round": 5,
+      "question": 4,
+      "ns": 293250
+    },
+    {
+      "round": 5,
+      "question": 6,
+      "ns": 1401167
+    },
+    {
+      "round": 5,
+      "question": 30,
+      "ns": 323291
+    },
+    {
+      "round": 5,
+      "question": 32,
+      "ns": 323084
+    },
+    {
+      "round": 5,
+      "question": 26,
+      "ns": 414167
+    },
+    {
+      "round": 5,
+      "question": 23,
+      "ns": 406167
+    },
+    {
+      "round": 5,
+      "question": 25,
+      "ns": 300875
+    },
+    {
+      "round": 5,
+      "question": 31,
+      "ns": 334875
+    },
+    {
+      "round": 5,
+      "question": 2,
+      "ns": 287792
+    },
+    {
+      "round": 5,
+      "question": 16,
+      "ns": 299833
+    },
+    {
+      "round": 5,
+      "question": 51,
+      "ns": 1007625
+    },
+    {
+      "round": 5,
+      "question": 59,
+      "ns": 393375
+    },
+    {
+      "round": 5,
+      "question": 41,
+      "ns": 222500
+    },
+    {
+      "round": 5,
+      "question": 9,
+      "ns": 1432958
+    },
+    {
+      "round": 5,
+      "question": 13,
+      "ns": 674250
+    },
+    {
+      "round": 5,
+      "question": 20,
+      "ns": 489334
+    },
+    {
+      "round": 5,
+      "question": 53,
+      "ns": 780041
+    },
+    {
+      "round": 5,
+      "question": 8,
+      "ns": 1294750
+    },
+    {
+      "round": 5,
+      "question": 54,
+      "ns": 663791
+    },
+    {
+      "round": 5,
+      "question": 43,
+      "ns": 391958
+    },
+    {
+      "round": 5,
+      "question": 55,
+      "ns": 446208
+    },
+    {
+      "round": 5,
+      "question": 36,
+      "ns": 324500
+    },
+    {
+      "round": 5,
+      "question": 24,
+      "ns": 513625
+    },
+    {
+      "round": 5,
+      "question": 18,
+      "ns": 1637667
+    },
+    {
+      "round": 5,
+      "question": 49,
+      "ns": 600000
+    },
+    {
+      "round": 5,
+      "question": 29,
+      "ns": 420667
+    },
+    {
+      "round": 5,
+      "question": 60,
+      "ns": 883833
+    },
+    {
+      "round": 5,
+      "question": 21,
+      "ns": 1739625
+    },
+    {
+      "round": 5,
+      "question": 14,
+      "ns": 653667
+    },
+    {
+      "round": 5,
+      "question": 34,
+      "ns": 1955834
+    },
+    {
+      "round": 5,
+      "question": 56,
+      "ns": 1106666
+    },
+    {
+      "round": 5,
+      "question": 47,
+      "ns": 273708
+    },
+    {
+      "round": 5,
+      "question": 15,
+      "ns": 452375
+    },
+    {
+      "round": 5,
+      "question": 37,
+      "ns": 344292
+    },
+    {
+      "round": 5,
+      "question": 52,
+      "ns": 709000
+    },
+    {
+      "round": 5,
+      "question": 1,
+      "ns": 406875
+    },
+    {
+      "round": 5,
+      "question": 50,
+      "ns": 447083
+    },
+    {
+      "round": 5,
+      "question": 5,
+      "ns": 1725959
+    },
+    {
+      "round": 5,
+      "question": 45,
+      "ns": 225834
+    },
+    {
+      "round": 5,
+      "question": 27,
+      "ns": 622833
+    },
+    {
+      "round": 5,
+      "question": 33,
+      "ns": 474416
+    },
+    {
+      "round": 5,
+      "question": 48,
+      "ns": 530167
+    },
+    {
+      "round": 5,
+      "question": 3,
+      "ns": 353167
+    },
+    {
+      "round": 5,
+      "question": 12,
+      "ns": 368708
+    },
+    {
+      "round": 5,
+      "question": 44,
+      "ns": 386583
+    },
+    {
+      "round": 5,
+      "question": 40,
+      "ns": 1131458
+    },
+    {
+      "round": 6,
+      "question": 51,
+      "ns": 1003583
+    },
+    {
+      "round": 6,
+      "question": 4,
+      "ns": 298375
+    },
+    {
+      "round": 6,
+      "question": 8,
+      "ns": 1198291
+    },
+    {
+      "round": 6,
+      "question": 57,
+      "ns": 745458
+    },
+    {
+      "round": 6,
+      "question": 60,
+      "ns": 723875
+    },
+    {
+      "round": 6,
+      "question": 10,
+      "ns": 1346084
+    },
+    {
+      "round": 6,
+      "question": 56,
+      "ns": 731958
+    },
+    {
+      "round": 6,
+      "question": 42,
+      "ns": 344625
+    },
+    {
+      "round": 6,
+      "question": 11,
+      "ns": 484334
+    },
+    {
+      "round": 6,
+      "question": 44,
+      "ns": 414000
+    },
+    {
+      "round": 6,
+      "question": 35,
+      "ns": 343250
+    },
+    {
+      "round": 6,
+      "question": 34,
+      "ns": 1432792
+    },
+    {
+      "round": 6,
+      "question": 53,
+      "ns": 788084
+    },
+    {
+      "round": 6,
+      "question": 46,
+      "ns": 444041
+    },
+    {
+      "round": 6,
+      "question": 49,
+      "ns": 504292
+    },
+    {
+      "round": 6,
+      "question": 33,
+      "ns": 454875
+    },
+    {
+      "round": 6,
+      "question": 27,
+      "ns": 536417
+    },
+    {
+      "round": 6,
+      "question": 36,
+      "ns": 282708
+    },
+    {
+      "round": 6,
+      "question": 37,
+      "ns": 357125
+    },
+    {
+      "round": 6,
+      "question": 19,
+      "ns": 650834
+    },
+    {
+      "round": 6,
+      "question": 41,
+      "ns": 211500
+    },
+    {
+      "round": 6,
+      "question": 9,
+      "ns": 1318791
+    },
+    {
+      "round": 6,
+      "question": 32,
+      "ns": 323417
+    },
+    {
+      "round": 6,
+      "question": 18,
+      "ns": 1250125
+    },
+    {
+      "round": 6,
+      "question": 59,
+      "ns": 409250
+    },
+    {
+      "round": 6,
+      "question": 47,
+      "ns": 211500
+    },
+    {
+      "round": 6,
+      "question": 12,
+      "ns": 329083
+    },
+    {
+      "round": 6,
+      "question": 1,
+      "ns": 367209
+    },
+    {
+      "round": 6,
+      "question": 7,
+      "ns": 1391417
+    },
+    {
+      "round": 6,
+      "question": 31,
+      "ns": 327458
+    },
+    {
+      "round": 6,
+      "question": 50,
+      "ns": 439625
+    },
+    {
+      "round": 6,
+      "question": 43,
+      "ns": 303791
+    },
+    {
+      "round": 6,
+      "question": 5,
+      "ns": 1345041
+    },
+    {
+      "round": 6,
+      "question": 3,
+      "ns": 326000
+    },
+    {
+      "round": 6,
+      "question": 13,
+      "ns": 671292
+    },
+    {
+      "round": 6,
+      "question": 58,
+      "ns": 642209
+    },
+    {
+      "round": 6,
+      "question": 26,
+      "ns": 478625
+    },
+    {
+      "round": 6,
+      "question": 16,
+      "ns": 354792
+    },
+    {
+      "round": 6,
+      "question": 6,
+      "ns": 1528958
+    },
+    {
+      "round": 6,
+      "question": 15,
+      "ns": 381834
+    },
+    {
+      "round": 6,
+      "question": 2,
+      "ns": 306792
+    },
+    {
+      "round": 6,
+      "question": 40,
+      "ns": 1047458
+    },
+    {
+      "round": 6,
+      "question": 30,
+      "ns": 351250
+    },
+    {
+      "round": 6,
+      "question": 54,
+      "ns": 610458
+    },
+    {
+      "round": 6,
+      "question": 38,
+      "ns": 440875
+    },
+    {
+      "round": 6,
+      "question": 55,
+      "ns": 385458
+    },
+    {
+      "round": 6,
+      "question": 45,
+      "ns": 215708
+    },
+    {
+      "round": 6,
+      "question": 39,
+      "ns": 657750
+    },
+    {
+      "round": 6,
+      "question": 24,
+      "ns": 471625
+    },
+    {
+      "round": 6,
+      "question": 29,
+      "ns": 384625
+    },
+    {
+      "round": 6,
+      "question": 48,
+      "ns": 534625
+    },
+    {
+      "round": 6,
+      "question": 17,
+      "ns": 1553375
+    },
+    {
+      "round": 6,
+      "question": 28,
+      "ns": 965791
+    },
+    {
+      "round": 6,
+      "question": 52,
+      "ns": 711750
+    },
+    {
+      "round": 6,
+      "question": 25,
+      "ns": 309542
+    },
+    {
+      "round": 6,
+      "question": 20,
+      "ns": 507833
+    },
+    {
+      "round": 6,
+      "question": 23,
+      "ns": 411333
+    },
+    {
+      "round": 6,
+      "question": 21,
+      "ns": 1386958
+    },
+    {
+      "round": 6,
+      "question": 14,
+      "ns": 497125
+    },
+    {
+      "round": 6,
+      "question": 22,
+      "ns": 1143958
+    },
+    {
+      "round": 7,
+      "question": 5,
+      "ns": 1381167
+    },
+    {
+      "round": 7,
+      "question": 15,
+      "ns": 399583
+    },
+    {
+      "round": 7,
+      "question": 40,
+      "ns": 1003125
+    },
+    {
+      "round": 7,
+      "question": 48,
+      "ns": 528792
+    },
+    {
+      "round": 7,
+      "question": 45,
+      "ns": 206334
+    },
+    {
+      "round": 7,
+      "question": 59,
+      "ns": 430708
+    },
+    {
+      "round": 7,
+      "question": 43,
+      "ns": 312083
+    },
+    {
+      "round": 7,
+      "question": 34,
+      "ns": 1353917
+    },
+    {
+      "round": 7,
+      "question": 52,
+      "ns": 663958
+    },
+    {
+      "round": 7,
+      "question": 37,
+      "ns": 338041
+    },
+    {
+      "round": 7,
+      "question": 49,
+      "ns": 529584
+    },
+    {
+      "round": 7,
+      "question": 27,
+      "ns": 557416
+    },
+    {
+      "round": 7,
+      "question": 36,
+      "ns": 303334
+    },
+    {
+      "round": 7,
+      "question": 41,
+      "ns": 207542
+    },
+    {
+      "round": 7,
+      "question": 9,
+      "ns": 1266584
+    },
+    {
+      "round": 7,
+      "question": 4,
+      "ns": 291458
+    },
+    {
+      "round": 7,
+      "question": 53,
+      "ns": 754042
+    },
+    {
+      "round": 7,
+      "question": 57,
+      "ns": 696500
+    },
+    {
+      "round": 7,
+      "question": 2,
+      "ns": 282916
+    },
+    {
+      "round": 7,
+      "question": 54,
+      "ns": 520959
+    },
+    {
+      "round": 7,
+      "question": 25,
+      "ns": 267458
+    },
+    {
+      "round": 7,
+      "question": 50,
+      "ns": 434333
+    },
+    {
+      "round": 7,
+      "question": 35,
+      "ns": 306958
+    },
+    {
+      "round": 7,
+      "question": 3,
+      "ns": 294500
+    },
+    {
+      "round": 7,
+      "question": 20,
+      "ns": 480459
+    },
+    {
+      "round": 7,
+      "question": 39,
+      "ns": 622625
+    },
+    {
+      "round": 7,
+      "question": 31,
+      "ns": 316459
+    },
+    {
+      "round": 7,
+      "question": 7,
+      "ns": 1417583
+    },
+    {
+      "round": 7,
+      "question": 47,
+      "ns": 209500
+    },
+    {
+      "round": 7,
+      "question": 10,
+      "ns": 1235542
+    },
+    {
+      "round": 7,
+      "question": 28,
+      "ns": 1053750
+    },
+    {
+      "round": 7,
+      "question": 26,
+      "ns": 472875
+    },
+    {
+      "round": 7,
+      "question": 14,
+      "ns": 561208
+    },
+    {
+      "round": 7,
+      "question": 12,
+      "ns": 351542
+    },
+    {
+      "round": 7,
+      "question": 6,
+      "ns": 1449625
+    },
+    {
+      "round": 7,
+      "question": 56,
+      "ns": 763125
+    },
+    {
+      "round": 7,
+      "question": 33,
+      "ns": 452084
+    },
+    {
+      "round": 7,
+      "question": 46,
+      "ns": 452083
+    },
+    {
+      "round": 7,
+      "question": 32,
+      "ns": 307375
+    },
+    {
+      "round": 7,
+      "question": 30,
+      "ns": 320167
+    },
+    {
+      "round": 7,
+      "question": 24,
+      "ns": 448083
+    },
+    {
+      "round": 7,
+      "question": 19,
+      "ns": 657041
+    },
+    {
+      "round": 7,
+      "question": 29,
+      "ns": 386459
+    },
+    {
+      "round": 7,
+      "question": 11,
+      "ns": 396667
+    },
+    {
+      "round": 7,
+      "question": 21,
+      "ns": 1592292
+    },
+    {
+      "round": 7,
+      "question": 17,
+      "ns": 1345750
+    },
+    {
+      "round": 7,
+      "question": 23,
+      "ns": 455625
+    },
+    {
+      "round": 7,
+      "question": 16,
+      "ns": 360625
+    },
+    {
+      "round": 7,
+      "question": 18,
+      "ns": 1299166
+    },
+    {
+      "round": 7,
+      "question": 8,
+      "ns": 1020500
+    },
+    {
+      "round": 7,
+      "question": 13,
+      "ns": 719667
+    },
+    {
+      "round": 7,
+      "question": 44,
+      "ns": 415833
+    },
+    {
+      "round": 7,
+      "question": 38,
+      "ns": 431667
+    },
+    {
+      "round": 7,
+      "question": 60,
+      "ns": 783584
+    },
+    {
+      "round": 7,
+      "question": 42,
+      "ns": 307875
+    },
+    {
+      "round": 7,
+      "question": 51,
+      "ns": 953292
+    },
+    {
+      "round": 7,
+      "question": 22,
+      "ns": 1187708
+    },
+    {
+      "round": 7,
+      "question": 1,
+      "ns": 372042
+    },
+    {
+      "round": 7,
+      "question": 55,
+      "ns": 370792
+    },
+    {
+      "round": 7,
+      "question": 58,
+      "ns": 646084
+    },
+    {
+      "round": 8,
+      "question": 13,
+      "ns": 626167
+    },
+    {
+      "round": 8,
+      "question": 4,
+      "ns": 294792
+    },
+    {
+      "round": 8,
+      "question": 33,
+      "ns": 455083
+    },
+    {
+      "round": 8,
+      "question": 28,
+      "ns": 1000083
+    },
+    {
+      "round": 8,
+      "question": 9,
+      "ns": 1220417
+    },
+    {
+      "round": 8,
+      "question": 2,
+      "ns": 280667
+    },
+    {
+      "round": 8,
+      "question": 56,
+      "ns": 708791
+    },
+    {
+      "round": 8,
+      "question": 37,
+      "ns": 352834
+    },
+    {
+      "round": 8,
+      "question": 59,
+      "ns": 386917
+    },
+    {
+      "round": 8,
+      "question": 10,
+      "ns": 1255250
+    },
+    {
+      "round": 8,
+      "question": 31,
+      "ns": 320250
+    },
+    {
+      "round": 8,
+      "question": 54,
+      "ns": 525041
+    },
+    {
+      "round": 8,
+      "question": 52,
+      "ns": 625000
+    },
+    {
+      "round": 8,
+      "question": 55,
+      "ns": 355458
+    },
+    {
+      "round": 8,
+      "question": 21,
+      "ns": 1376834
+    },
+    {
+      "round": 8,
+      "question": 48,
+      "ns": 522500
+    },
+    {
+      "round": 8,
+      "question": 12,
+      "ns": 360417
+    },
+    {
+      "round": 8,
+      "question": 49,
+      "ns": 504834
+    },
+    {
+      "round": 8,
+      "question": 29,
+      "ns": 363750
+    },
+    {
+      "round": 8,
+      "question": 47,
+      "ns": 212042
+    },
+    {
+      "round": 8,
+      "question": 17,
+      "ns": 1385375
+    },
+    {
+      "round": 8,
+      "question": 42,
+      "ns": 363333
+    },
+    {
+      "round": 8,
+      "question": 3,
+      "ns": 351834
+    },
+    {
+      "round": 8,
+      "question": 1,
+      "ns": 406666
+    },
+    {
+      "round": 8,
+      "question": 22,
+      "ns": 1264416
+    },
+    {
+      "round": 8,
+      "question": 38,
+      "ns": 430750
+    },
+    {
+      "round": 8,
+      "question": 26,
+      "ns": 408917
+    },
+    {
+      "round": 8,
+      "question": 5,
+      "ns": 1428500
+    },
+    {
+      "round": 8,
+      "question": 41,
+      "ns": 210292
+    },
+    {
+      "round": 8,
+      "question": 24,
+      "ns": 503541
+    },
+    {
+      "round": 8,
+      "question": 18,
+      "ns": 1267666
+    },
+    {
+      "round": 8,
+      "question": 44,
+      "ns": 380417
+    },
+    {
+      "round": 8,
+      "question": 36,
+      "ns": 269375
+    },
+    {
+      "round": 8,
+      "question": 20,
+      "ns": 575041
+    },
+    {
+      "round": 8,
+      "question": 16,
+      "ns": 328875
+    },
+    {
+      "round": 8,
+      "question": 60,
+      "ns": 766542
+    },
+    {
+      "round": 8,
+      "question": 30,
+      "ns": 298000
+    },
+    {
+      "round": 8,
+      "question": 25,
+      "ns": 259875
+    },
+    {
+      "round": 8,
+      "question": 58,
+      "ns": 659500
+    },
+    {
+      "round": 8,
+      "question": 7,
+      "ns": 1564250
+    },
+    {
+      "round": 8,
+      "question": 32,
+      "ns": 320875
+    },
+    {
+      "round": 8,
+      "question": 43,
+      "ns": 317708
+    },
+    {
+      "round": 8,
+      "question": 40,
+      "ns": 998125
+    },
+    {
+      "round": 8,
+      "question": 23,
+      "ns": 424209
+    },
+    {
+      "round": 8,
+      "question": 46,
+      "ns": 433750
+    },
+    {
+      "round": 8,
+      "question": 27,
+      "ns": 565792
+    },
+    {
+      "round": 8,
+      "question": 53,
+      "ns": 716167
+    },
+    {
+      "round": 8,
+      "question": 34,
+      "ns": 1388125
+    },
+    {
+      "round": 8,
+      "question": 15,
+      "ns": 404083
+    },
+    {
+      "round": 8,
+      "question": 50,
+      "ns": 440959
+    },
+    {
+      "round": 8,
+      "question": 6,
+      "ns": 1315667
+    },
+    {
+      "round": 8,
+      "question": 11,
+      "ns": 398500
+    },
+    {
+      "round": 8,
+      "question": 39,
+      "ns": 663709
+    },
+    {
+      "round": 8,
+      "question": 14,
+      "ns": 492334
+    },
+    {
+      "round": 8,
+      "question": 19,
+      "ns": 626459
+    },
+    {
+      "round": 8,
+      "question": 35,
+      "ns": 325917
+    },
+    {
+      "round": 8,
+      "question": 57,
+      "ns": 699583
+    },
+    {
+      "round": 8,
+      "question": 8,
+      "ns": 1097167
+    },
+    {
+      "round": 8,
+      "question": 45,
+      "ns": 220000
+    },
+    {
+      "round": 8,
+      "question": 51,
+      "ns": 894334
+    },
+    {
+      "round": 9,
+      "question": 49,
+      "ns": 510917
+    },
+    {
+      "round": 9,
+      "question": 52,
+      "ns": 620458
+    },
+    {
+      "round": 9,
+      "question": 59,
+      "ns": 384042
+    },
+    {
+      "round": 9,
+      "question": 3,
+      "ns": 316666
+    },
+    {
+      "round": 9,
+      "question": 32,
+      "ns": 301833
+    },
+    {
+      "round": 9,
+      "question": 20,
+      "ns": 485791
+    },
+    {
+      "round": 9,
+      "question": 51,
+      "ns": 879625
+    },
+    {
+      "round": 9,
+      "question": 35,
+      "ns": 295125
+    },
+    {
+      "round": 9,
+      "question": 14,
+      "ns": 486542
+    },
+    {
+      "round": 9,
+      "question": 15,
+      "ns": 392667
+    },
+    {
+      "round": 9,
+      "question": 1,
+      "ns": 373542
+    },
+    {
+      "round": 9,
+      "question": 28,
+      "ns": 994250
+    },
+    {
+      "round": 9,
+      "question": 11,
+      "ns": 370583
+    },
+    {
+      "round": 9,
+      "question": 16,
+      "ns": 283833
+    },
+    {
+      "round": 9,
+      "question": 12,
+      "ns": 306708
+    },
+    {
+      "round": 9,
+      "question": 46,
+      "ns": 427959
+    },
+    {
+      "round": 9,
+      "question": 21,
+      "ns": 1402375
+    },
+    {
+      "round": 9,
+      "question": 6,
+      "ns": 1510750
+    },
+    {
+      "round": 9,
+      "question": 48,
+      "ns": 557834
+    },
+    {
+      "round": 9,
+      "question": 8,
+      "ns": 1118500
+    },
+    {
+      "round": 9,
+      "question": 4,
+      "ns": 306250
+    },
+    {
+      "round": 9,
+      "question": 50,
+      "ns": 448584
+    },
+    {
+      "round": 9,
+      "question": 9,
+      "ns": 1236375
+    },
+    {
+      "round": 9,
+      "question": 56,
+      "ns": 823625
+    },
+    {
+      "round": 9,
+      "question": 27,
+      "ns": 549708
+    },
+    {
+      "round": 9,
+      "question": 10,
+      "ns": 1300958
+    },
+    {
+      "round": 9,
+      "question": 44,
+      "ns": 388792
+    },
+    {
+      "round": 9,
+      "question": 37,
+      "ns": 361416
+    },
+    {
+      "round": 9,
+      "question": 45,
+      "ns": 212709
+    },
+    {
+      "round": 9,
+      "question": 26,
+      "ns": 411500
+    },
+    {
+      "round": 9,
+      "question": 33,
+      "ns": 464209
+    },
+    {
+      "round": 9,
+      "question": 42,
+      "ns": 305042
+    },
+    {
+      "round": 9,
+      "question": 57,
+      "ns": 716083
+    },
+    {
+      "round": 9,
+      "question": 2,
+      "ns": 274625
+    },
+    {
+      "round": 9,
+      "question": 31,
+      "ns": 340709
+    },
+    {
+      "round": 9,
+      "question": 18,
+      "ns": 1315584
+    },
+    {
+      "round": 9,
+      "question": 36,
+      "ns": 293208
+    },
+    {
+      "round": 9,
+      "question": 53,
+      "ns": 727167
+    },
+    {
+      "round": 9,
+      "question": 19,
+      "ns": 639584
+    },
+    {
+      "round": 9,
+      "question": 41,
+      "ns": 208333
+    },
+    {
+      "round": 9,
+      "question": 24,
+      "ns": 451708
+    },
+    {
+      "round": 9,
+      "question": 17,
+      "ns": 1396333
+    },
+    {
+      "round": 9,
+      "question": 43,
+      "ns": 326042
+    },
+    {
+      "round": 9,
+      "question": 58,
+      "ns": 710375
+    },
+    {
+      "round": 9,
+      "question": 25,
+      "ns": 334000
+    },
+    {
+      "round": 9,
+      "question": 5,
+      "ns": 1866709
+    },
+    {
+      "round": 9,
+      "question": 55,
+      "ns": 454709
+    },
+    {
+      "round": 9,
+      "question": 29,
+      "ns": 394625
+    },
+    {
+      "round": 9,
+      "question": 39,
+      "ns": 756292
+    },
+    {
+      "round": 9,
+      "question": 13,
+      "ns": 660833
+    },
+    {
+      "round": 9,
+      "question": 60,
+      "ns": 730167
+    },
+    {
+      "round": 9,
+      "question": 38,
+      "ns": 462875
+    },
+    {
+      "round": 9,
+      "question": 47,
+      "ns": 210667
+    },
+    {
+      "round": 9,
+      "question": 30,
+      "ns": 345125
+    },
+    {
+      "round": 9,
+      "question": 7,
+      "ns": 1535709
+    },
+    {
+      "round": 9,
+      "question": 54,
+      "ns": 558792
+    },
+    {
+      "round": 9,
+      "question": 34,
+      "ns": 1371250
+    },
+    {
+      "round": 9,
+      "question": 23,
+      "ns": 443084
+    },
+    {
+      "round": 9,
+      "question": 22,
+      "ns": 1182625
+    },
+    {
+      "round": 9,
+      "question": 40,
+      "ns": 994167
+    },
+    {
+      "round": 10,
+      "question": 20,
+      "ns": 527708
+    },
+    {
+      "round": 10,
+      "question": 49,
+      "ns": 528833
+    },
+    {
+      "round": 10,
+      "question": 8,
+      "ns": 1025292
+    },
+    {
+      "round": 10,
+      "question": 44,
+      "ns": 387333
+    },
+    {
+      "round": 10,
+      "question": 17,
+      "ns": 1398625
+    },
+    {
+      "round": 10,
+      "question": 42,
+      "ns": 344458
+    },
+    {
+      "round": 10,
+      "question": 50,
+      "ns": 463500
+    },
+    {
+      "round": 10,
+      "question": 11,
+      "ns": 473583
+    },
+    {
+      "round": 10,
+      "question": 52,
+      "ns": 758250
+    },
+    {
+      "round": 10,
+      "question": 16,
+      "ns": 336125
+    },
+    {
+      "round": 10,
+      "question": 56,
+      "ns": 757666
+    },
+    {
+      "round": 10,
+      "question": 40,
+      "ns": 1138416
+    },
+    {
+      "round": 10,
+      "question": 51,
+      "ns": 926750
+    },
+    {
+      "round": 10,
+      "question": 7,
+      "ns": 1508208
+    },
+    {
+      "round": 10,
+      "question": 31,
+      "ns": 332042
+    },
+    {
+      "round": 10,
+      "question": 32,
+      "ns": 327875
+    },
+    {
+      "round": 10,
+      "question": 9,
+      "ns": 1172375
+    },
+    {
+      "round": 10,
+      "question": 48,
+      "ns": 525959
+    },
+    {
+      "round": 10,
+      "question": 36,
+      "ns": 280792
+    },
+    {
+      "round": 10,
+      "question": 39,
+      "ns": 667416
+    },
+    {
+      "round": 10,
+      "question": 10,
+      "ns": 1338250
+    },
+    {
+      "round": 10,
+      "question": 15,
+      "ns": 386792
+    },
+    {
+      "round": 10,
+      "question": 59,
+      "ns": 418417
+    },
+    {
+      "round": 10,
+      "question": 12,
+      "ns": 327084
+    },
+    {
+      "round": 10,
+      "question": 13,
+      "ns": 655125
+    },
+    {
+      "round": 10,
+      "question": 22,
+      "ns": 1158167
+    },
+    {
+      "round": 10,
+      "question": 58,
+      "ns": 642250
+    },
+    {
+      "round": 10,
+      "question": 24,
+      "ns": 463291
+    },
+    {
+      "round": 10,
+      "question": 55,
+      "ns": 363000
+    },
+    {
+      "round": 10,
+      "question": 23,
+      "ns": 424375
+    },
+    {
+      "round": 10,
+      "question": 27,
+      "ns": 593917
+    },
+    {
+      "round": 10,
+      "question": 6,
+      "ns": 1371542
+    },
+    {
+      "round": 10,
+      "question": 47,
+      "ns": 233375
+    },
+    {
+      "round": 10,
+      "question": 21,
+      "ns": 1366083
+    },
+    {
+      "round": 10,
+      "question": 53,
+      "ns": 730875
+    },
+    {
+      "round": 10,
+      "question": 33,
+      "ns": 445500
+    },
+    {
+      "round": 10,
+      "question": 1,
+      "ns": 379083
+    },
+    {
+      "round": 10,
+      "question": 29,
+      "ns": 357125
+    },
+    {
+      "round": 10,
+      "question": 5,
+      "ns": 1357041
+    },
+    {
+      "round": 10,
+      "question": 37,
+      "ns": 342167
+    },
+    {
+      "round": 10,
+      "question": 57,
+      "ns": 704709
+    },
+    {
+      "round": 10,
+      "question": 41,
+      "ns": 206750
+    },
+    {
+      "round": 10,
+      "question": 45,
+      "ns": 216000
+    },
+    {
+      "round": 10,
+      "question": 4,
+      "ns": 275167
+    },
+    {
+      "round": 10,
+      "question": 19,
+      "ns": 643834
+    },
+    {
+      "round": 10,
+      "question": 30,
+      "ns": 320584
+    },
+    {
+      "round": 10,
+      "question": 34,
+      "ns": 1317875
+    },
+    {
+      "round": 10,
+      "question": 43,
+      "ns": 307542
+    },
+    {
+      "round": 10,
+      "question": 60,
+      "ns": 734083
+    },
+    {
+      "round": 10,
+      "question": 14,
+      "ns": 486000
+    },
+    {
+      "round": 10,
+      "question": 54,
+      "ns": 518583
+    },
+    {
+      "round": 10,
+      "question": 35,
+      "ns": 310292
+    },
+    {
+      "round": 10,
+      "question": 46,
+      "ns": 433292
+    },
+    {
+      "round": 10,
+      "question": 18,
+      "ns": 1251125
+    },
+    {
+      "round": 10,
+      "question": 3,
+      "ns": 296291
+    },
+    {
+      "round": 10,
+      "question": 26,
+      "ns": 404875
+    },
+    {
+      "round": 10,
+      "question": 2,
+      "ns": 275292
+    },
+    {
+      "round": 10,
+      "question": 25,
+      "ns": 284167
+    },
+    {
+      "round": 10,
+      "question": 38,
+      "ns": 407459
+    },
+    {
+      "round": 10,
+      "question": 28,
+      "ns": 1087209
+    }
+  ]
+}

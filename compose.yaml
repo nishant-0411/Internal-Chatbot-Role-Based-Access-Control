@@ -1,0 +1,53 @@
+services:
+  api:
+    build: .
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?Set a random SECRET_KEY before starting Compose}
+      ACCESS_TOKENS_EXPIRE_MINUTES: "30"
+      ALGORITHM: HS256
+      DATABASE_URL: sqlite:////srv/chat/state/users.db
+      DATA_PATH: /srv/chat/data
+      REDIS_URL: redis://redis:6379/0
+      MAX_HISTORY: "10"
+      CHAT_LIMIT: ${CHAT_LIMIT:-10}
+      CHAT_WINDOW_SECONDS: ${CHAT_WINDOW_SECONDS:-60}
+      OLLAMA_URL: http://ollama:11434/api/generate
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-phi3:mini}
+      OLLAMA_NUM_CTX: ${OLLAMA_NUM_CTX:-4096}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./data:/srv/chat/data:ro
+      - users:/srv/chat/state
+      - logs:/srv/chat/logs
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+  ollama:
+    image: ollama/ollama:0.35.1
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - models:/root/.ollama
+volumes:
+  users:
+  logs:
+  models:

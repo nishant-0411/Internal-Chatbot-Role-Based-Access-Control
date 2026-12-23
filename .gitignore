@@ -233,3 +233,6 @@ venv/
 
 # Mac OS
 .DS_Store
+
+# Local request audit trail
+logs/audit.jsonl*

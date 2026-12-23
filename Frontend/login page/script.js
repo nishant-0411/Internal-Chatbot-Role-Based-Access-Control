@@ -117,7 +117,6 @@ if (registerForm) {
             full_name: document.getElementById('reg-full-name').value,
             email: document.getElementById('reg-email').value,
             department: document.getElementById('reg-department').value,
-            role: document.getElementById('reg-role').value,
             manager_id: document.getElementById('reg-manager-id').value,
             password: password
         };

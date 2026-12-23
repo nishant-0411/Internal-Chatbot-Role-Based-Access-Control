@@ -1,7 +1,10 @@
+from asyncio import to_thread
+from contextlib import aclosing
+
 from app.core.logger import logger
 from app.services.retrieval import retrieve
 from app.services.streaming import stream_ollama
-from app.core.cache import get_cached_query, set_cached_query
+from app.core.cache import get_cached_query, set_cached_query, response_key
 
 def build_prompt(query, contexts, history=None):
     conversation_context = ""
@@ -49,22 +52,26 @@ def build_prompt(query, contexts, history=None):
 
             Answer:"""
 
-def stream_response(query: str, user_role: str, conversation_history=None):
-    logger.info(f"User Role: {user_role}")
-    logger.info(f"User Query: {query}")
-
-    cached_response = get_cached_query(query, user_role)
-    if cached_response:
-        logger.info("Found response in query cache.")
-        yield cached_response
-        return
-
-    contexts = retrieve(query, user_role, top_k=3)
+async def stream_response(query: str, user_role: str, conversation_history=None, *, username=None, audit_state=None):
+    contexts = await to_thread(retrieve, query, user_role, top_k=3)
+    if audit_state is not None:
+        audit_state.chunk_ids = [c["chunk_id"] for c in contexts]
     prompt = build_prompt(query, contexts, conversation_history)
 
-    full_response = ""
-    for chunk in stream_ollama(prompt):
-        full_response += chunk
-        yield chunk
+    # Always reauthorize before cache lookup. Only reuse context-free first turns.
+    key = None
+    if username and not conversation_history:
+        key = response_key(username, user_role, prompt)
+        cached_response = await to_thread(get_cached_query, key)
+        if cached_response:
+            yield cached_response
+            return
 
-    set_cached_query(query, user_role, full_response)
+    parts = []
+    async with aclosing(stream_ollama(prompt)) as stream:
+        async for chunk in stream:
+            parts.append(chunk)
+            yield chunk
+
+    if key and parts:
+        await to_thread(set_cached_query, key, "".join(parts))

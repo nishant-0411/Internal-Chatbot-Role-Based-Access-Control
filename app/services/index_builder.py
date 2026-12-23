@@ -2,6 +2,7 @@ import os
 import re
 import yaml
 from pathlib import Path
+from app.core.access import COLLECTIONS, document_roles
 from app.core.config import settings
 from app.core.logger import logger
 
@@ -21,8 +22,9 @@ class IndexBuilder:
         total_chunks = 0
         total_pages = 0
 
-        for root, _, files in os.walk(settings.DATA_PATH):
-            for file in files:
+        for root, directories, files in os.walk(settings.DATA_PATH):
+            directories.sort()
+            for file in sorted(files):
                 if not file.endswith(".md"):
                     continue
 
@@ -31,20 +33,21 @@ class IndexBuilder:
 
                 metadata, body = self.parse_markdown(filepath)
 
-                if not metadata:
+                if not isinstance(metadata, dict):
                     continue
-                
+
+                source = filepath.relative_to(settings.DATA_PATH)
+                collection = source.parts[0].casefold()
+                department = metadata.get("department")
+                roles = document_roles(metadata.get("role_access"))
+                if (collection not in COLLECTIONS or not roles
+                        or not isinstance(department, str)
+                        or department.strip().casefold().replace(" ", "_") != collection):
+                    logger.warning("Skipping invalid access metadata: %s", filepath)
+                    continue
+
                 sections = self.split_into_sections(body)
-
-                roles = metadata.get("role_access", [])
-                if isinstance(roles, str):
-                    roles = set(r.strip().casefold() for r in roles.split(","))
-                elif roles:
-                    roles = set(str(r).casefold() for r in roles)
-                else:
-                    roles = set()
-
-                for section in sections:
+                for section_no, section in enumerate(sections):
                     if not section.strip():
                         continue
                     
@@ -60,9 +63,10 @@ class IndexBuilder:
                         chunk_text = " ".join(words[i : i + chunk_size])
                         
                         CHUNKS.append({
+                            "chunk_id": f"{source.as_posix()}#{section_no}:{i}",
                             "document_name": metadata.get("title", file),
                             "section_title": metadata.get("document_type", "General"),
-                            "department": metadata.get("department", "General"),
+                            "department": collection,
                             "sensitivity": metadata.get("sensitivity", "Internal"),
                             "role_access": roles,
                             "content": chunk_text

@@ -3,6 +3,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 from app.api import auth
 from app.api import chat
+from app.core.audit import AuditMiddleware
+from app.core.config import engine
+from app.models import Base
 from app.core.logger import logger
 from app.services.index_builder import build_index
 from app.services.retrieval import initialize_bm25
@@ -12,6 +15,7 @@ async def lifespan(app: FastAPI):
     logger.info("🚀 Internal Chatbot API is starting up...")
     logger.info("Routers registered: auth, chat")
     
+    Base.metadata.create_all(bind=engine)
     # Initialize in-memory BM25 index
     try:
         build_index()
@@ -34,8 +38,10 @@ app.add_middleware(
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["X-Request-ID", "Retry-After"],
 )
 
+app.add_middleware(AuditMiddleware)
 app.include_router(auth.router)
 app.include_router(chat.router)
 

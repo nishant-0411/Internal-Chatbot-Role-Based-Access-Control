@@ -1,0 +1,62 @@
+name: Backend CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install backend and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y redis-server
+          echo "R1_REDIS_SERVER=$(command -v redis-server)" >> "$GITHUB_ENV"
+          python -m pip install -r requirements-test.txt
+      - name: Test Python backend with live isolated Redis
+        run: python -m pytest -q --cov=app --cov=main --cov-report=term-missing --cov-fail-under=90
+      - name: Test SSE client
+        run: node --test tests/chat_stream.test.js
+
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      FULL_STACK: ${{ github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/codex/verify-deployment' }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate an ephemeral signing key
+        run: |
+          echo "SECRET_KEY=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+      - name: Build and check API and Redis connectivity
+        run: |
+          docker compose config --quiet
+          docker compose up --build --wait api
+          curl --fail --silent --show-error http://127.0.0.1:8000/
+          docker compose exec -T api python -c 'from app.core.cache import redis_client; assert redis_client.ping()'
+      - name: Start Ollama and run an authenticated Phi-3 chat
+        if: env.FULL_STACK == 'true'
+        run: |
+          docker compose up --wait ollama
+          docker compose ps
+          docker compose exec -T ollama ollama pull phi3:mini > "$RUNNER_TEMP/pull.log" 2>&1 || {
+            tail -c 500 "$RUNNER_TEMP/pull.log"
+            exit 1
+          }
+          docker compose exec -T ollama ollama list
+          docker compose exec -T api python - < benchmarks/compose_smoke.py
+      - name: Collect diagnostics
+        if: failure()
+        run: docker compose logs --tail 60
+      - name: Remove disposable CI containers and volumes
+        if: always()
+        run: docker compose down -v
